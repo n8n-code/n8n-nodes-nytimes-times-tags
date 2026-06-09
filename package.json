@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-nytimes-times-tags",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "With the TimesTags API, you can mine the riches of the New York Times tag set. The TimesTags service matches your query to the controlled vocabularies that fuel NYTimes.com metadata. You supply a s..",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-nytimes-times-tags",
@@ -11,7 +11,7 @@
     "n8n-community-node-package",
     "openapi",
     "swagger",
-    "api",
+    "API",
     "automation",
     "workflow",
     "nytimes-times-tags"

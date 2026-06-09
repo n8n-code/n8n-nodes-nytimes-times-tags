@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class NytimesTimesTags implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'nytimes-times-tags',
+		displayName: 'Nytimes Times Tags',
 		name: 'N8nDevNytimesTimesTags',
 		icon: { light: 'file:./nytimes-times-tags.png', dark: 'file:./nytimes-times-tags.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'With the TimesTags API, you can mine the riches of the New York Times tag set. The TimesTags service matches your query to the controlled vocabularies that fuel NYTimes.com metadata. You supply a s..',
-		defaults: { name: 'nytimes-times-tags' },
+		defaults: { name: 'Nytimes Times Tags' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

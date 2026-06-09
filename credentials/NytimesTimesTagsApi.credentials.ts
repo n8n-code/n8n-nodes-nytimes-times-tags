@@ -8,7 +8,7 @@ import type {
 export class NytimesTimesTagsApi implements ICredentialType {
 	name = 'N8nDevNytimesTimesTagsApi';
 
-	displayName = 'nytimes-times-tags API';
+	displayName = 'Nytimes Times Tags API';
 
 	icon: Icon = { light: 'file:../nodes/NytimesTimesTags/nytimes-times-tags.png', dark: 'file:../nodes/NytimesTimesTags/nytimes-times-tags.dark.png' };
 
@@ -22,7 +22,7 @@ export class NytimesTimesTagsApi implements ICredentialType {
 			default: 'http://api.nytimes.com/svc/suggest/v1',
 			required: true,
 			placeholder: 'http://api.nytimes.com/svc/suggest/v1',
-			description: 'The base URL of your nytimes-times-tags API server',
+			description: 'The base URL of your Nytimes Times Tags API server',
 		},
 		{
 			displayName: 'API Key',
